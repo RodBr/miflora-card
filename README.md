@@ -5,7 +5,7 @@
 
 A Home Assistant Lovelace card to report MiFlora sensors
 
-![miflora-card](https://github.com/lbouriez/lovelace-miflora-card/raw/master/miflora-card.png)
+![miflora-card](https://github.com/RodBr/miflora-card/blob/master/miflora-card.png?raw=true)
 
 ## Options
 

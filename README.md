@@ -9,16 +9,18 @@ A Home Assistant Lovelace card to report MiFlora sensors
 
 ## Options
 
-| Name             | Type    | Requirement  | Description                                   |
-| ---------------- | ------- | ------------ | --------------------------------------------- |
-| type             | string  | **Required** | `custom:miflora-card`                         |
-| title            | string  | **Required** | Name of the plant being monitored             |
-| image            | string  | **Required** | Path to an image of the plant being monitored |
-| min_moisture     | integer | Optional     | Minimum moisture content for this plant       |
-| max_moisture     | integer | Optional     | Maximum moisture content for this plant       |
-| min_conductivity | integer | Optional     | Minimum conductivity reading for this plant   |
-| min_temperature  | integer | Optional     | Minimum temperature for this plant            |
-| entities         | list    | **Required** | A list sensors to be monitored                |
+| Name             | Type    | Requirement  | Description                                       |
+| ---------------- | ------- | ------------ |---------------------------------------------------|
+| type             | string  | **Required** | `custom:miflora-card`                             |
+| title            | string  | **Required** | Name of the plant being monitored                 |
+| image            | string  | **Required** | Path to an image of the plant being monitored     |
+| min_moisture     | integer | Optional     | Minimum moisture content for this plant           |
+| max_moisture     | integer | Optional     | Maximum moisture content for this plant           |
+| min_conductivity | integer | Optional     | Minimum conductivity reading for this plant       |
+| min_temperature  | integer | Optional     | Minimum temperature for this plant                |
+| battery          | integer | Optional     | Indicates Battery level of plant monitor device   |
+| signal_strength  | integer | Optional     | Indicates signal strength of plant monitor device |
+| entities         | list    | **Required** | A list sensors to be monitored                    |
 
 ### Entities
 
@@ -62,4 +64,6 @@ resources:
     name: Fertility
   - entity: sensor.miflora_1_battery
     type: battery
+  - entity: sensor.miflora_1_signal_strength
+  - type: signal_strength 
 ```
